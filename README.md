@@ -1,7 +1,7 @@
 # Ex.No.6 AI-Assisted Programming and Debugging
 
-**Date:**
-**Register no.:**
+**Date: 07-12-2026** 
+**Register no.: 212225040058**
 
 ## Aim
 To write and run Python code that talks to more than one AI tool through their APIs, compares what they give back, and turns the comparison into useful insights. Using the persona pattern, I also generate code in Python, C and Java for one small application, then find bugs, optimise it, explain the complexity, write unit tests, and finally compare manual coding with AI-assisted coding.
